@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/tool/wrench"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/tool/wrench"
+    }
 }

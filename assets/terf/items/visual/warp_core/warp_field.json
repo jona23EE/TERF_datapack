@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/visual/warp_core/warp_field"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/visual/warp_core/warp_field"
+    }
 }

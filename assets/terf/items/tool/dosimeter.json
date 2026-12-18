@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/tool/dosimeter"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/tool/dosimeter"
+    }
 }

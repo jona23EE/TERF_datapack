@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "minecraft:block/waxed_copper_grate"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "minecraft:block/waxed_copper_grate"
+    }
 }

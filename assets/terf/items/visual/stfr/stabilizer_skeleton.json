@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/visual/stfr/stabilizer_skeleton"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/visual/stfr/stabilizer_skeleton"
+    }
 }

@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/part/heat_sink"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/part/heat_sink"
+    }
 }

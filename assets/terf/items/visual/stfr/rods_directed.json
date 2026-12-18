@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/visual/stfr/rods_directed"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/visual/stfr/rods_directed"
+    }
 }

@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/visual/ebf_glow"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/visual/ebf_glow"
+    }
 }

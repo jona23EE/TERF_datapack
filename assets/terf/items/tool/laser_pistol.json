@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/tool/laser_pistol"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/tool/laser_pistol"
+    }
 }

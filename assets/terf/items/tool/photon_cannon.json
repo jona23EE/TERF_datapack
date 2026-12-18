@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/tool/photon_cannon"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/tool/photon_cannon"
+    }
 }

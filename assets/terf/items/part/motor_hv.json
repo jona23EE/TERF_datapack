@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/part/motor_hv"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/part/motor_hv"
+    }
 }

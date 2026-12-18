@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/visual/receptacle/polished_blackstone"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/visual/receptacle/polished_blackstone"
+    }
 }

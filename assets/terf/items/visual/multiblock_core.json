@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/visual/multiblock_core"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/visual/multiblock_core"
+    }
 }

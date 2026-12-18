@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/part/music_disc_greg"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/part/music_disc_greg"
+    }
 }

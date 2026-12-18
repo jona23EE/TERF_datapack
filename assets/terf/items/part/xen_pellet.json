@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/part/xen_pellet"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/part/xen_pellet"
+    }
 }

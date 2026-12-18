@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/visual/receptacle/crafting_table"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/visual/receptacle/crafting_table"
+    }
 }

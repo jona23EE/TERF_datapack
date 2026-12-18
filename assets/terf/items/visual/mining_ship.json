@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/visual/mining_ship"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/visual/mining_ship"
+    }
 }

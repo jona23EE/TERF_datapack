@@ -1,6 +1,6 @@
 {
-	"parent": "minecraft:item/generated",
-	"textures": {
-	  "layer0": "terf:item/syringe_empty"
-	}
+    "parent": "minecraft:item/generated",
+    "textures": {
+      "layer0": "terf:item/syringe_empty"
+    }
   }

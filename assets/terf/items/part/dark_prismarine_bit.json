@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/part/dark_prismarine_bit"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/part/dark_prismarine_bit"
+    }
 }
