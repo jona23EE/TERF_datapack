@@ -1,7 +1,7 @@
 {
-	"parent": "terf:item/tool/capsule/standard_5",
-	"textures": {
-		"0": "terf:item/model/pressurized_capsule",
-		"particle": "terf:item/model/pressurized_capsule"
-	}
+    "parent": "terf:item/tool/capsule/standard_5",
+    "textures": {
+        "0": "terf:item/model/pressurized_capsule",
+        "particle": "terf:item/model/pressurized_capsule"
+    }
 }

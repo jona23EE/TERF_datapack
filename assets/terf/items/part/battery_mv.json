@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/part/battery_mv"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/part/battery_mv"
+    }
 }

@@ -1,7 +1,7 @@
 {
-	"parent": "minecraft:item/generated",
-	"textures": {
-	  "layer0": "terf:item/syringe_3",
-	  "layer1": "terf:item/syringe_3_overlay"
-	}
+    "parent": "minecraft:item/generated",
+    "textures": {
+      "layer0": "terf:item/syringe_3",
+      "layer1": "terf:item/syringe_3_overlay"
+    }
   }

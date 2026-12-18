@@ -19,7 +19,7 @@
       "minecraft:rarity": "rare",
       "minecraft:entity_data": {
         "id": "minecraft:marker",
-	      "Tags": ["terf_multiblockcore"]
+          "Tags": ["terf_multiblockcore"]
       },
       "minecraft:lore": [
         {"italic":false,"text":"Controller of all multiblock"},

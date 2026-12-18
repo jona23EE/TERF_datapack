@@ -1,7 +1,7 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/visual/seismic_blast_flash",
-		"tints":[{"type":"minecraft:custom_model_data","default":0,"index":0}]
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/visual/seismic_blast_flash",
+        "tints":[{"type":"minecraft:custom_model_data","default":0,"index":0}]
+    }
 }

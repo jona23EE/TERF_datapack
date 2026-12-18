@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/visual/mrt/body"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/visual/mrt/body"
+    }
 }

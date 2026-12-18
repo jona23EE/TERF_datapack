@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/tool/hard_hat"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/tool/hard_hat"
+    }
 }

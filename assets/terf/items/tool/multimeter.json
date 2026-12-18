@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/tool/multimeter"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/tool/multimeter"
+    }
 }

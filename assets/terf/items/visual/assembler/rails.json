@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/visual/assembler/rails"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/visual/assembler/rails"
+    }
 }

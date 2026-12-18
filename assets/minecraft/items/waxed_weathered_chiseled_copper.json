@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "minecraft:block/waxed_weathered_chiseled_copper"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "minecraft:block/waxed_weathered_chiseled_copper"
+    }
 }

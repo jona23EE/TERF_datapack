@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/part/capsule_housing"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/part/capsule_housing"
+    }
 }

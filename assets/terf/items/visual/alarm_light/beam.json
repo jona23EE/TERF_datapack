@@ -1,9 +1,9 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/visual/alarm_light/beam",
-		"tints": [
-			{"type":"minecraft:custom_model_data","default":0,"index":0}
-		]
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/visual/alarm_light/beam",
+        "tints": [
+            {"type":"minecraft:custom_model_data","default":0,"index":0}
+        ]
+    }
 }

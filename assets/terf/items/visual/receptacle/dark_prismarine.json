@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/visual/receptacle/dark_prismarine"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/visual/receptacle/dark_prismarine"
+    }
 }

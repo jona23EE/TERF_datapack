@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "minecraft:item/ender_chest"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/ender_chest"
+    }
 }

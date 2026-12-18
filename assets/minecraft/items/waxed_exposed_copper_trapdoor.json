@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "minecraft:block/waxed_exposed_copper_trapdoor_bottom"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "minecraft:block/waxed_exposed_copper_trapdoor_bottom"
+    }
 }

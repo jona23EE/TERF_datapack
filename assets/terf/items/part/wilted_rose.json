@@ -1,6 +1,6 @@
 {
-	"model": {
-		"type": "minecraft:model",
-		"model": "terf:item/part/wilted_rose"
-	}
+    "model": {
+        "type": "minecraft:model",
+        "model": "terf:item/part/wilted_rose"
+    }
 }

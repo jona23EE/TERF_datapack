@@ -1,19 +1,19 @@
 {
-	"format_version": "1.21.6",
-	"textures": {
-		"0": "gui/demo_background",
-		"particle": "gui/demo_background"
-	},
-	"elements": [
-		{
-			"from": [-1, -1, 0],
-			"to": [17, 17, 0],
-			"rotation": {"angle": 0, "axis": "y", "origin": [7, 6, 16]},
-			"faces": {
-				"south": {"uv": [4.9375, 0.375, 0.4375, 4.875], "rotation": 180, "texture": "#0"}
-			}
-		}
-	],
-	"gui_light": "front",
-	"display": {}
+    "format_version": "1.21.6",
+    "textures": {
+        "0": "gui/demo_background",
+        "particle": "gui/demo_background"
+    },
+    "elements": [
+        {
+            "from": [-1, -1, 0],
+            "to": [17, 17, 0],
+            "rotation": {"angle": 0, "axis": "y", "origin": [7, 6, 16]},
+            "faces": {
+                "south": {"uv": [4.9375, 0.375, 0.4375, 4.875], "rotation": 180, "texture": "#0"}
+            }
+        }
+    ],
+    "gui_light": "front",
+    "display": {}
 }
